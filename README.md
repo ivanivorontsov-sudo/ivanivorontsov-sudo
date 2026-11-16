@@ -5,6 +5,8 @@
 - **Главный каталог проектов:** https://ivanivorontsov-sudo.github.io/
 - **Визитка и портфолио:** https://ivanivorontsov-sudo.github.io/vizitka/
 - **GitHub:** https://github.com/ivanivorontsov-sudo
+- **Политика конфиденциальности сайта:** https://ivanivorontsov-sudo.github.io/privacy.html
+- **Правовая информация и адрес для официальных заявлений:** https://ivanivorontsov-sudo.github.io/legal.html
 
 ## Мастерская из 1616 браузерных инструментов
 
@@ -24,7 +26,7 @@
 ## Другие веб-инструменты и справочники
 
 - **Справочник 100 программ и сервисов:** https://ivanivorontsov-sudo.github.io/tools-audit/ — сравнение тарифов, рекламы, облачной обработки и телеметрии.
-- **Ежедневная мастерская:** https://ivanivorontsov-sudo.github.io/daily-tools/ — 11 локальных инструментов для текста, файлов, изображений, таблиц и URL.
+- **Ежедневная мастерская:** https://ivanivorontsov-sudo.github.io/daily-tools/ — 12 локальных инструментов для текста, файлов, изображений, таблиц и URL.
   Политика приватности: https://ivanivorontsov-sudo.github.io/daily-tools/privacy.html
 - **PDF Мастер:** https://ivanivorontsov-sudo.github.io/pdf-master/ — объединение и сортировка PDF, поворот и извлечение страниц, нумерация и очистка стандартных метаданных.
   Политика приватности: https://ivanivorontsov-sudo.github.io/pdf-master/privacy.html
