@@ -36,6 +36,7 @@
 Все открытые проекты (более 70) собраны в [главном каталоге](https://ivanivorontsov-sudo.github.io/). Например: [Тирпроц](https://github.com/ivanivorontsov-sudo/tirproc), [Пульт](https://github.com/ivanivorontsov-sudo/pulpit-os).
 
 Стихи и другие произведения: https://www.chitalnya.ru/users/ivanvorontsov/
+Музыка (Suno): https://suno.com/@ivanivorontsov
 
 ## Правовая информация и предупреждение об использовании
 
