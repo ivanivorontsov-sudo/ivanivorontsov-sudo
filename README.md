@@ -2,8 +2,7 @@
 
 Разрабатываю приложения, игры, настольные программы и браузерные инструменты для Android, Windows, Linux и веба.
 
-- **Главный каталог проектов:** https://ivanivorontsov-sudo.github.io/
-- **Визитка и портфолио:** https://ivanivorontsov-sudo.github.io/vizitka/
+- **Основной сайт и каталог проектов:** https://ivanivorontsov-sudo.github.io/
 - **GitHub:** https://github.com/ivanivorontsov-sudo
 - **Политика конфиденциальности сайта:** https://ivanivorontsov-sudo.github.io/privacy.html
 - **Правовая информация и адрес для официальных заявлений:** https://ivanivorontsov-sudo.github.io/legal.html
